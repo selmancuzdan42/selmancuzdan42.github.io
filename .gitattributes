@@ -1,0 +1,2 @@
+# Studio checks exact file bytes on both Windows and Linux.
+logs/** -text

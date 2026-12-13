@@ -196,7 +196,7 @@ document.addEventListener('keydown', e => {
 document.addEventListener('focusin', e => {
   if(!menu.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
 });
-const links = [...menu.querySelectorAll('a')];
+const links = [...menu.querySelectorAll('a[href^="#"]')];
 const sections = links.map(a => document.querySelector(a.hash));
 function updateNav() {
   const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 3;
