@@ -1,6 +1,23 @@
 {
   "studio": 1,
-  "posts": [],
+  "posts": [
+    {
+      "id": "59d3e095-fecc-46ab-a5a5-13c27e396d6c",
+      "title": "Tarayıcıya Bir URL Yazdığımızda Arka Planda Neler Oluyor?",
+      "slug": "url-yolculugu",
+      "body": "",
+      "category": "Web Teknolojileri",
+      "tags": [
+        "URL",
+        "DNS",
+        "HTTPS",
+        "HTTP"
+      ],
+      "date": "2026-12-13",
+      "cover": "media/1bc5d3ac-9f2f-4c06-b66b-f0053c9afe98.png",
+      "version": "3cdff653dc2cbb373db1ed15299af2ad08d23120e3a13e65a66cd2eec1d48c9e"
+    }
+  ],
   "managed": {
     "assets/gece.png": "ad0eaf75aedb7d34563e772dc249ab1347da70f10023cb90bc1db03b119d1cf4",
     "assets/inter-LICENSE.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
@@ -11,9 +28,13 @@
     "assets/space-grotesk-LICENSE.txt": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
     "assets/space-grotesk-latin-ext-wght-normal.woff2": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166",
     "assets/space-grotesk-latin-wght-normal.woff2": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
-    "index.html": "53b5f25788dd467369dc262b6ec30836af5fcb01e6db6fa3e8af1ff48fb98aa5",
+    "index.html": "a8212ab781288aeeb1bfcef06ade4366a6bcc3a887da72fa62175fcff9e8fec1",
     "logs.css": "32e74cf79689216dbc42a63091dcdfa1d35967270502822192f1d5fd21dac0d1",
-    "logs.js": "9630a50732cdb66920d2e9c900d5307f69271fac0d3123380340e56fa55c497f",
-    "posts.js": "797937829666d447dc1a08a43935a34951a963d3d5e6b8d26daa633c2255f6db"
+    "logs.js": "68df729dfb5acf91d71643dd6e87b06710dc31383479b58607c7eede1bb9503e",
+    "media/1bc5d3ac-9f2f-4c06-b66b-f0053c9afe98.png": "848f8706d5adf936aaf679cd56980c90682ea40fe9b4e337f3664ea32f463c76",
+    "media/79a94671-3a3b-4933-b372-2eac73ab81de.png": "196482a19718057cc3ed58289a15ab75a416d74e2343937f548e01fd8c1d904c",
+    "posts.js": "a5498a6c18ab5c22abdc6038deab1235e580899071182f1587412f841cb871dd",
+    "posts/59d3e095-fecc-46ab-a5a5-13c27e396d6c.md": "999ec4855ecfcf4b16738deb907663d702c96982d3a11e47995c79143ab03df8",
+    "url-yolculugu/index.html": "90641322c4eb64e171f36ced90fec2520b87ac0ba8e5d70c8f3584e8d8b8b46d"
   }
 }

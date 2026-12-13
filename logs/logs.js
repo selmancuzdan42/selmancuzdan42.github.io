@@ -91,7 +91,7 @@ window.addEventListener('resize',updateProgress);
 function menu(open){$('menu').classList.toggle('open',open);$('mobile').setAttribute('aria-expanded',open)}
 $('mobile').onclick=()=>menu(!$('menu').classList.contains('open'));
 document.addEventListener('keydown',e=>{
-
+ 
  if(e.key==='Escape')menu(false);
  if(e.key==='/'&&!current&&e.target!==$('query')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();$('query').focus()}
 });

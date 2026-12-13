@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060b16">
+<title>Tarayıcıya Bir URL Yazdığımızda Arka Planda Neler Oluyor? · ~/logs · s3lm4n</title>
+<link rel="icon" href="/logs/assets/s3lm4n.svg">
+<link rel="stylesheet" href="/logs/logs.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4-7 4z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M13 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M10 10l8-8 4 4-8 8-5 1zM16 4l4 4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2-10-1v14c4-1 8-1 10 1 2-2 6-2 10-1V5c-4-1-8-1-10 1v14"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 4h6l3 3h9v12H3z"/></symbol>
+<symbol id="dots" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="fileIcon" viewBox="0 0 24 24"><path d="M3 16v4h18v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+</svg>
+<header>
+<div class="wrap bar">
+<a class="brand" href="/logs/#logs"><img src="/logs/assets/s3lm4n.svg" alt="">s3lm4n</a>
+<nav id="menu" aria-label="Ana menü">
+<a href="/logs/#logs" id="navLogs"><svg><use href="#book"/></svg>Yazılar</a>
+<a href="/logs/#kaydedilenler" id="navSaved"><svg><use href="#bookmark"/></svg>Kaydedilenler</a>
+<a href="https://selmancuzdan42.github.io/" target="_blank" rel="noopener noreferrer"><svg><use href="#folder"/></svg>Portfolyo</a>
+</nav>
+<div class="actions">
+<button id="mobile" aria-expanded="false" aria-controls="menu" aria-label="Menü"><svg><use href="#dots"/></svg></button></div>
+</div><div id="progress"></div>
+</header>
+<main>
+<div id="library">
+<section class="hero">
+<div class="illustration" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap lead">
+<div class="cmd"><b>root@s3lm4n</b><span>:</span>~<span>$</span> <em>ls -la</em></div>
+<h1><span>~/</span>logs</h1>
+<p>CTF yarışmalarından, açık kaynak projelerimden ve öğrencilik hayatımdan notlar.</p>
+</div>
+</section>
+<section class="wrap libraryBody" aria-label="Yazı arşivi">
+<div class="tools">
+<div id="categories" role="group" aria-label="Kategoriler"></div>
+<label class="search"><svg><use href="#search"/></svg><input type="search" id="query" placeholder="Yazılarda ara..." aria-label="Yazılarda ara"><kbd>/</kbd></label>
+</div>
+<div id="notice" hidden></div>
+<div class="grid" id="grid"></div>
+<div class="empty" hidden id="empty"><h2></h2><p></p><button id="reset" class="secondary">Tüm yazılar</button></div>
+</section>
+</div>
+<div id="reading" hidden></div>
+</main>
+<footer class="wrap"><span>© 2026 Selman CÜZDAN</span><span>~/logs</span></footer>
+
+<div class="toast" role="status" hidden></div>
+<script src="/logs/posts.js"></script>
+<script src="/logs/logs.js"></script>
+</body></html>
